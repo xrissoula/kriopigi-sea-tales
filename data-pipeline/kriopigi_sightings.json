@@ -60,11 +60,11 @@
       "id": 417407971,
       "observed_on": "2026-09-24",
       "place_guess": "Παραλία Λευκή Περιστέρα, Κρυοπηγή, Κεντρική Μακεδονία, GR",
-      "species_guess": null,
+      "species_guess": "Carpobrotus acinaciformis",
       "scientific_name": "Carpobrotus acinaciformis",
       "common_name": "Sally-my-handsome",
       "rank": "species",
-      "quality_grade": "needs_id",
+      "quality_grade": "research",
       "observer": "geruk_vadym",
       "photo_url": "https://static.inaturalist.org/photos/768881173/medium.jpg",
       "url": "https://www.inaturalist.org/observations/417407971"
