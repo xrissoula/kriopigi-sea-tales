@@ -4,7 +4,7 @@
     "latitude": 40.046,
     "longitude": 23.48
   },
-  "generated_at_utc": "2026-12-25T17:48:13.422227+00:00",
+  "generated_at_utc": "2026-12-25T22:57:53.378263+00:00",
   "marine": {
     "marine_model_grid": {
       "latitude": 40.0625,
@@ -12,56 +12,47 @@
     },
     "sea_temperature_c": 16.4,
     "current": {
-      "speed_m_s": 0.0128,
-      "speed_cm_s": 1.3,
-      "toward_degrees": 123,
-      "toward": "SE",
-      "model_time": "2026-12-25T17:45:00.000000000"
+      "speed_m_s": 0.0476,
+      "speed_cm_s": 4.8,
+      "toward_degrees": 246,
+      "toward": "SW",
+      "model_time": "2026-12-25T22:45:00.000000000"
     },
     "waves": {
-      "significant_height_m": 0.21,
-      "mean_period_s": 1.6,
-      "from_degrees": 52,
+      "significant_height_m": 0.39,
+      "mean_period_s": 2.0,
+      "from_degrees": 42,
       "from": "NE",
-      "model_time": "2026-12-25T17:00:00.000000000"
+      "model_time": "2026-12-25T22:00:00.000000000"
     },
-    "temperature_model_time": "2026-12-25T17:00:00.000000000"
+    "temperature_model_time": "2026-12-25T22:00:00.000000000"
   },
   "weather": {
     "weather_model_grid": {
       "latitude": 40.064465,
       "longitude": 23.457668
     },
-    "forecast_time_local": "2026-12-25T20:00",
+    "forecast_time_local": "2026-12-26T01:00",
     "air_temperature_c": 10.2,
-    "apparent_temperature_c": 7.8,
+    "apparent_temperature_c": 7.4,
     "cloud_cover_percent": 100,
-    "precipitation_mm": 1.0,
+    "precipitation_mm": 1.1,
     "weather": "Slight rain",
-    "atmospheric_visibility_km": 14.1,
+    "atmospheric_visibility_km": 6.2,
     "wind": {
-      "speed_m_s": 3.61,
-      "gust_m_s": 5.9,
-      "from_degrees": 42,
+      "speed_m_s": 4.1,
+      "gust_m_s": 6.6,
+      "from_degrees": 34,
       "from": "NE"
     }
   },
   "daily": [
     {
-      "date": "2026-12-25",
-      "sunrise": "2026-12-25T07:46",
-      "sunset": "2026-12-25T17:06",
-      "wind_speed_max_kmh": 13.6,
-      "wind_direction_dominant_degrees": 328,
-      "wave_height_max_m": 0.68,
-      "sea_temperature_max_c": 15.8
-    },
-    {
       "date": "2026-12-26",
       "sunrise": "2026-12-26T07:46",
       "sunset": "2026-12-26T17:06",
-      "wind_speed_max_kmh": 22.1,
-      "wind_direction_dominant_degrees": 38,
+      "wind_speed_max_kmh": 25.5,
+      "wind_direction_dominant_degrees": 41,
       "wave_height_max_m": 0.52,
       "sea_temperature_max_c": 15.9
     },
@@ -69,7 +60,7 @@
       "date": "2026-12-27",
       "sunrise": "2026-12-27T07:47",
       "sunset": "2026-12-27T17:07",
-      "wind_speed_max_kmh": 16.6,
+      "wind_speed_max_kmh": 16.4,
       "wind_direction_dominant_degrees": 47,
       "wave_height_max_m": 0.52,
       "sea_temperature_max_c": 15.9
@@ -78,8 +69,8 @@
       "date": "2026-12-28",
       "sunrise": "2026-12-28T07:47",
       "sunset": "2026-12-28T17:08",
-      "wind_speed_max_kmh": 9.2,
-      "wind_direction_dominant_degrees": 272,
+      "wind_speed_max_kmh": 11.5,
+      "wind_direction_dominant_degrees": 276,
       "wave_height_max_m": 0.26,
       "sea_temperature_max_c": 16.0
     },
@@ -87,8 +78,8 @@
       "date": "2026-12-29",
       "sunrise": "2026-12-29T07:47",
       "sunset": "2026-12-29T17:08",
-      "wind_speed_max_kmh": 14.1,
-      "wind_direction_dominant_degrees": 293,
+      "wind_speed_max_kmh": 14.8,
+      "wind_direction_dominant_degrees": 282,
       "wave_height_max_m": 0.2,
       "sea_temperature_max_c": 16.1
     },
@@ -96,10 +87,19 @@
       "date": "2026-12-30",
       "sunrise": "2026-12-30T07:47",
       "sunset": "2026-12-30T17:09",
-      "wind_speed_max_kmh": 4.8,
-      "wind_direction_dominant_degrees": 279,
+      "wind_speed_max_kmh": 4.7,
+      "wind_direction_dominant_degrees": 250,
       "wave_height_max_m": 0.04,
       "sea_temperature_max_c": 16.1
+    },
+    {
+      "date": "2026-12-31",
+      "sunrise": "2026-12-31T07:47",
+      "sunset": "2026-12-31T17:10",
+      "wind_speed_max_kmh": 6.6,
+      "wind_direction_dominant_degrees": 178,
+      "wave_height_max_m": 0.62,
+      "sea_temperature_max_c": 16.0
     }
   ],
   "sources": {
